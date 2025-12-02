@@ -1,0 +1,8 @@
+.cow-container{
+    position: absolute;
+}
+.cow-image{
+    object-fit: cover;
+    height: 50px;
+    
+}
